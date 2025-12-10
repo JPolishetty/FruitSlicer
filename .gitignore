@@ -1,0 +1,28 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+SysInfo.txt
+*.apk
+*.aab
+*.unitypackage
+
+# Visual Studio cache
+.vs/
+*.csproj
+*.sln
+*.user
+*.pidb
+*.svd
+*.ide
+*.suo
+*.tmp
+*.pdb
+*.opendb
+
+# OS files
+.DS_Store
+Thumbs.db
